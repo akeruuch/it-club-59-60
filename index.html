@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-клуб «Старт»</title>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">Старт / IT-клуб</a>
+    <nav aria-label="Главное меню">
+      <a href="#about">О клубе</a>
+      <a href="#topics">Занятия</a>
+      <a href="#meeting">Встреча</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="label">УЧИМСЯ ВМЕСТЕ</p>
+        <h1>Наш учебный IT-клуб</h1>
+        <p>Разбираемся в веб-разработке, делаем небольшие сайты и помогаем друг другу с кодом.</p>
+        <a class="button" href="#meeting">Ближайшая встреча</a>
+      </div>
+      <img src="images/laptop.svg" width="400" height="280" alt="Ноутбук с открытым HTML-кодом">
+    </section>
+
+    <section id="about">
+      <h2>Начать можно с нуля</h2>
+      <p>Мы — небольшая группа студентов. На встречах берём одну тему, пробуем её на практике и обсуждаем, что получилось. Для участия достаточно ноутбука и желания разобраться.</p>
+    </section>
+
+    <section id="topics">
+      <h2>Что будем делать</h2>
+      <div class="cards">
+        <article>
+          <span class="number">01 / HTML</span>
+          <h3>Соберём страницу</h3>
+          <p>Добавим заголовки, текст, картинки и ссылки.</p>
+        </article>
+        <article>
+          <span class="number">02 / CSS</span>
+          <h3>Добавим оформление</h3>
+          <p>Подберём цвета и сделаем страницу удобной на телефоне.</p>
+        </article>
+        <article>
+          <span class="number">03 / GIT</span>
+          <h3>Опубликуем сайт</h3>
+          <p>Сохраним код на GitHub и поделимся готовым сайтом.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="meeting" id="meeting">
+      <p class="label">БЛИЖАЙШАЯ ВСТРЕЧА</p>
+      <h2>Первая страница своими руками</h2>
+      <p>Пятница, 16:00 · компьютерный кабинет</p>
+      <p>Попробуем написать HTML и подключить к нему CSS.</p>
+      <button id="plan-button" type="button" aria-expanded="false" aria-controls="plan">Посмотреть план</button>
+      <ol id="plan" hidden>
+        <li>Создадим index.html и style.css.</li>
+        <li>Добавим текст, изображение и оформление.</li>
+        <li>Откроем страницу в браузере и проверим результат.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>IT-клуб «Старт» · учебный проект</footer>
+</body>
+</html>
